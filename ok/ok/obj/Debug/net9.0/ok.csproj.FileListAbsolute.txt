@@ -1,0 +1,14 @@
+F:\C#\ok\ok\bin\Debug\net9.0\ok.exe
+F:\C#\ok\ok\bin\Debug\net9.0\ok.deps.json
+F:\C#\ok\ok\bin\Debug\net9.0\ok.runtimeconfig.json
+F:\C#\ok\ok\bin\Debug\net9.0\ok.dll
+F:\C#\ok\ok\bin\Debug\net9.0\ok.pdb
+F:\C#\ok\ok\obj\Debug\net9.0\ok.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\ok\ok\obj\Debug\net9.0\ok.AssemblyInfoInputs.cache
+F:\C#\ok\ok\obj\Debug\net9.0\ok.AssemblyInfo.cs
+F:\C#\ok\ok\obj\Debug\net9.0\ok.csproj.CoreCompileInputs.cache
+F:\C#\ok\ok\obj\Debug\net9.0\ok.dll
+F:\C#\ok\ok\obj\Debug\net9.0\refint\ok.dll
+F:\C#\ok\ok\obj\Debug\net9.0\ok.pdb
+F:\C#\ok\ok\obj\Debug\net9.0\ok.genruntimeconfig.cache
+F:\C#\ok\ok\obj\Debug\net9.0\ref\ok.dll

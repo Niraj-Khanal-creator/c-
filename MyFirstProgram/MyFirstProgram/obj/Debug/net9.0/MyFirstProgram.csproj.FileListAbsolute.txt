@@ -1,0 +1,14 @@
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.AssemblyInfoInputs.cache
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.AssemblyInfo.cs
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.csproj.CoreCompileInputs.cache
+F:\C#\MyFirstProgram\MyFirstProgram\bin\Debug\net9.0\MyFirstProgram.exe
+F:\C#\MyFirstProgram\MyFirstProgram\bin\Debug\net9.0\MyFirstProgram.deps.json
+F:\C#\MyFirstProgram\MyFirstProgram\bin\Debug\net9.0\MyFirstProgram.runtimeconfig.json
+F:\C#\MyFirstProgram\MyFirstProgram\bin\Debug\net9.0\MyFirstProgram.dll
+F:\C#\MyFirstProgram\MyFirstProgram\bin\Debug\net9.0\MyFirstProgram.pdb
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.dll
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\refint\MyFirstProgram.dll
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.pdb
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\MyFirstProgram.genruntimeconfig.cache
+F:\C#\MyFirstProgram\MyFirstProgram\obj\Debug\net9.0\ref\MyFirstProgram.dll

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ok": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
