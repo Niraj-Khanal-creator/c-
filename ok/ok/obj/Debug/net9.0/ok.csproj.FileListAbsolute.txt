@@ -12,3 +12,4 @@ F:\C#\ok\ok\obj\Debug\net9.0\refint\ok.dll
 F:\C#\ok\ok\obj\Debug\net9.0\ok.pdb
 F:\C#\ok\ok\obj\Debug\net9.0\ok.genruntimeconfig.cache
 F:\C#\ok\ok\obj\Debug\net9.0\ref\ok.dll
+F:\C#\ok\ok\obj\Debug\net9.0\ok.sourcelink.json
