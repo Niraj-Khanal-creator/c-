@@ -1,0 +1,17 @@
+F:\C#\MyFirstApp\bin\Debug\net9.0\MyFirstApp.exe
+F:\C#\MyFirstApp\bin\Debug\net9.0\MyFirstApp.deps.json
+F:\C#\MyFirstApp\bin\Debug\net9.0\MyFirstApp.runtimeconfig.json
+F:\C#\MyFirstApp\bin\Debug\net9.0\MyFirstApp.runtimeconfig.dev.json
+F:\C#\MyFirstApp\bin\Debug\net9.0\MyFirstApp.dll
+F:\C#\MyFirstApp\bin\Debug\net9.0\MyFirstApp.pdb
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.AssemblyInfoInputs.cache
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.AssemblyInfo.cs
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.csproj.CoreCompileInputs.cache
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.sourcelink.json
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.dll
+F:\C#\MyFirstApp\obj\Debug\net9.0\refint\MyFirstApp.dll
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.pdb
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.genruntimeconfig.cache
+F:\C#\MyFirstApp\obj\Debug\net9.0\ref\MyFirstApp.dll
+F:\C#\MyFirstApp\obj\Debug\net9.0\MyFirstApp.csproj.Up2Date
