@@ -1,37 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "F:\\C#\\ok\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{BDB7B38D-E881-4C64-8424-66E62958362F}|ok\\ok.csproj|f:\\c#\\ok\\ok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDB7B38D-E881-4C64-8424-66E62958362F}|ok\\ok.csproj|solutionrelative:ok\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\C#\\ok\\ok\\Program.cs",
-              "RelativeDocumentMoniker": "ok\\Program.cs",
-              "ToolTip": "F:\\C#\\ok\\ok\\Program.cs*",
-              "RelativeToolTip": "ok\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T15:17:30.628Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }

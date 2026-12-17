@@ -1,50 +1,33 @@
-﻿
-using System;
+﻿using System;
 
-class Program
+public class Game()
 {
-    static void Main(string[] args)
+ static void Main(string[] args)
     {
-        string playAgain = "";
+        Console.WriteLine("Select which game do you want to play ");
+        Console.WriteLine("1:Rock paper and secissiors");
+        Console.WriteLine("2:Number guessing game ");
+        Console.WriteLine("3:Exit");
+        Console.WriteLine("Enter your choice (1 or 2):");
+        int choice = Convert.ToInt32(Console.ReadLine());
 
-        Random random = new Random();
-
-        string[] choices = { "ROCK", "PAPER", "SCISSORS" };
-
-        Console.WriteLine("Rock Paper Scissors Game");
-
-        while (playAgain.ToUpper() != "NO")
+        if (choice == 1)
         {
-            Console.WriteLine("\nEnter your choice (rock, paper, or scissors):");
-            string userChoice = Console.ReadLine().ToUpper();
-
-            string computerChoice = choices[random.Next(choices.Length)];
-
-            Console.WriteLine($"Computer chose: {computerChoice}");
-
-            if (userChoice == computerChoice)
-            {
-                Console.WriteLine($"It's a tie! Both chose {userChoice}.");
-            }
-            else if ((userChoice == "ROCK" && computerChoice == "SCISSORS") ||
-                     (userChoice == "PAPER" && computerChoice == "ROCK") ||
-                     (userChoice == "SCISSORS" && computerChoice == "PAPER"))
-            {
-                Console.WriteLine($"You win! {userChoice} beats {computerChoice}.");
-            }
-            else if (userChoice == "ROCK" || userChoice == "PAPER" || userChoice == "SCISSORS")
-            {
-                Console.WriteLine($"You lose! {computerChoice} beats {userChoice}.");
-            }
-            else
-            {
-                Console.WriteLine("Invalid choice!");
-            }
-
-            Console.WriteLine("\nDo you want to play again? (yes/no)");
-            playAgain = Console.ReadLine();
+            RockPaper game = new RockPaper();
+            game.start();
         }
-
-        Console.WriteLine("Thanks for playing!");
+        else if (choice == 2)
+        {
+            GuessGame game = new GuessGame();
+            game.start();
+        }
+        else if (choice == 3)
+        {
+            Console.WriteLine("Goodbye!");
+        }
+        else
+        {
+            Console.WriteLine("Invalid choice!");
+        }
     }
 }
