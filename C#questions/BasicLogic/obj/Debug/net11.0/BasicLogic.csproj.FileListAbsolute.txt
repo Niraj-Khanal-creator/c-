@@ -1,0 +1,17 @@
+F:\C#\C#questions\BasicLogic\bin\Debug\net11.0\BasicLogic.exe
+F:\C#\C#questions\BasicLogic\bin\Debug\net11.0\BasicLogic.deps.json
+F:\C#\C#questions\BasicLogic\bin\Debug\net11.0\BasicLogic.runtimeconfig.json
+F:\C#\C#questions\BasicLogic\bin\Debug\net11.0\BasicLogic.runtimeconfig.dev.json
+F:\C#\C#questions\BasicLogic\bin\Debug\net11.0\BasicLogic.dll
+F:\C#\C#questions\BasicLogic\bin\Debug\net11.0\BasicLogic.pdb
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.GeneratedMSBuildEditorConfig.editorconfig
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.AssemblyInfoInputs.cache
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.AssemblyInfo.cs
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.csproj.CoreCompileInputs.cache
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.sourcelink.json
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.dll
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\refint\BasicLogic.dll
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.pdb
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.genruntimeconfig.cache
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\ref\BasicLogic.dll
+F:\C#\C#questions\BasicLogic\obj\Debug\net11.0\BasicLogic.csproj.Up2Date
