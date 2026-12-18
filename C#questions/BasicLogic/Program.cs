@@ -33,7 +33,22 @@ public class BasicLogic{
                     PalindromeNumber palindrome =new PalindromeNumber();
                     palindrome.start();
                     break;
-                                
+                case 5:
+                    SumOfDigit sumOfDigit = new SumOfDigit();  
+                    sumOfDigit.Start();
+                    break;
+                case 6:
+                    MultiplicationTable multiplicationTable = new MultiplicationTable();   
+                    multiplicationTable.start();
+                    break;
+                case 7:
+                    Factorial factorial = new Factorial();
+                    factorial.start();
+                    break;
+                case 8:
+                    PrimeNumber primeNumber = new PrimeNumber();    
+                    primeNumber.Start();
+                    break;              
                 case 9:
                     Console.WriteLine("Exiting...");
                     break;
