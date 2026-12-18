@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AdvancedLogic/AdvancedLogic.csproj" />
+  <Project Path="ArraysStrings/ArraysStrings.csproj" />
+  <Project Path="BasicLogic/BasicLogic.csproj" />
+  <Project Path="MiniProjects/MiniProjects.csproj" />
+</Solution>
