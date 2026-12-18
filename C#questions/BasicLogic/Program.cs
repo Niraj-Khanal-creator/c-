@@ -29,7 +29,12 @@ public class BasicLogic{
                     ReverseNumber reverseNumber = new ReverseNumber();
                     reverseNumber.start();
                     break ;
-                 case 9:
+                case 4:
+                    PalindromeNumber palindrome =new PalindromeNumber();
+                    palindrome.start();
+                    break;
+                                
+                case 9:
                     Console.WriteLine("Exiting...");
                     break;
                 default:

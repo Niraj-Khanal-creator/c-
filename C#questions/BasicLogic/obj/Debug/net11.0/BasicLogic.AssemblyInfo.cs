@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BasicLogic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79c6fafc4a710ea8cb0ca96cc3dbc217a28023e3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25d45dcf90570295adeefc8d5771c4b4878f519b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BasicLogic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BasicLogic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
