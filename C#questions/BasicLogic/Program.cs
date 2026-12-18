@@ -26,6 +26,8 @@ public class BasicLogic{
                     LargestOfThree.start();
                     break;
                 case 3:
+                    ReverseNumber reverseNumber = new ReverseNumber();
+                    reverseNumber.start();
                     break ;
                  case 9:
                     Console.WriteLine("Exiting...");
