@@ -23,5 +23,6 @@ using System;
                 secondLargest=number;
             }
         }
-    }
+        Console.WriteLine("The second largest number is: " + secondLargest);
+    }  
 }

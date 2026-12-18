@@ -25,6 +25,8 @@ public class BasicLogic{
                     fib.start();
                     break;
                 case 3:
+                    secondLargest secondLargest = new secondLargest();
+                    secondLargest.start();
                     break ;
                 case 4:
                     break;
