@@ -21,6 +21,8 @@ public class BasicLogic{
                     Armstrong.Start();
                     break;
                 case 2:
+                    Fibonacci fib = new Fibonacci();
+                    fib.start();
                     break;
                 case 3:
                     break ;
