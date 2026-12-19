@@ -33,6 +33,8 @@ public class BasicLogic{
                     countVowels.Start();
                     break;
                 case 5:
+                    Anagram anagram = new Anagram();
+                    anagram.Start();
                     break;
                 case 6:
                     break;
