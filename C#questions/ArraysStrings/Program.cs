@@ -29,6 +29,8 @@ public class BasicLogic{
                     secondLargest.start();
                     break ;
                 case 4:
+                    CountVowels countVowels = new CountVowels();
+                    countVowels.Start();
                     break;
                 case 5:
                     break;
